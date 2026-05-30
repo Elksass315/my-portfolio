@@ -1,8 +1,8 @@
-import {NextRequest, NextResponse} from 'next/server';
+import { NextRequest, NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
-import {z} from 'zod';
+import { z } from 'zod';
 
-import {rateLimit} from '@/lib/rateLimit';
+import { rateLimit } from '@/lib/rateLimit';
 
 const contactSchema = z.object({
   name: z.string().trim().min(2).max(120),
@@ -42,17 +42,17 @@ export async function POST(request: NextRequest) {
   const parsed = contactSchema.safeParse(body);
 
   if (!parsed.success) {
-    return NextResponse.json({ok: false, error: 'invalid_payload'}, {status: 400});
+    return NextResponse.json({ ok: false, error: 'invalid_payload' }, { status: 400 });
   }
 
   const config = getEmailConfig();
 
   if (!config.ok) {
     console.error('Contact email configuration error:', config.error);
-    return NextResponse.json({ok: false, error: 'email_not_configured'}, {status: 500});
+    return NextResponse.json({ ok: false, error: 'email_not_configured' }, { status: 500 });
   }
 
-  const {name, email, message} = parsed.data;
+  const { name, email, message } = parsed.data;
   const transport = createTransport();
 
   try {
@@ -61,20 +61,20 @@ export async function POST(request: NextRequest) {
       to: config.to,
       replyTo: email,
       subject: `Portfolio contact from ${name}`,
-      text: buildTextMessage({name, email, message}),
-      html: buildHtmlMessage({name, email, message})
+      text: buildTextMessage({ name, email, message }),
+      html: buildHtmlMessage({ name, email, message })
     });
 
-    return NextResponse.json({ok: true});
+    return NextResponse.json({ ok: true });
   } catch (error) {
     console.error('Contact email send failed:', error);
-    return NextResponse.json({ok: false, error: 'send_failed'}, {status: 502});
+    return NextResponse.json({ ok: false, error: 'send_failed' }, { status: 502 });
   }
 }
 
 function createTransport() {
   if (process.env.CONTACT_EMAIL_TEST_MODE === 'true') {
-    return nodemailer.createTransport({jsonTransport: true});
+    return nodemailer.createTransport({ jsonTransport: true });
   }
 
   return nodemailer.createTransport({
@@ -92,21 +92,21 @@ function getEmailConfig() {
   const to = process.env.CONTACT_EMAIL_TO;
   const from = process.env.CONTACT_EMAIL_FROM ?? process.env.SMTP_USER;
 
-  if (!to) return {ok: false as const, error: 'Missing CONTACT_EMAIL_TO'};
-  if (!from) return {ok: false as const, error: 'Missing CONTACT_EMAIL_FROM or SMTP_USER'};
+  if (!to) return { ok: false as const, error: 'Missing CONTACT_EMAIL_TO' };
+  if (!from) return { ok: false as const, error: 'Missing CONTACT_EMAIL_FROM or SMTP_USER' };
 
   if (process.env.CONTACT_EMAIL_TEST_MODE === 'true') {
-    return {ok: true as const, to, from};
+    return { ok: true as const, to, from };
   }
 
   const required = ['SMTP_HOST', 'SMTP_USER', 'SMTP_PASS'] as const;
   const missing = required.filter((key) => !process.env[key]);
 
   if (missing.length > 0) {
-    return {ok: false as const, error: `Missing ${missing.join(', ')}`};
+    return { ok: false as const, error: `Missing ${missing.join(', ')}` };
   }
 
-  return {ok: true as const, to, from};
+  return { ok: true as const, to, from };
 }
 
 function getClientIp(request: NextRequest) {
@@ -114,11 +114,11 @@ function getClientIp(request: NextRequest) {
   return forwardedFor || request.headers.get('x-real-ip') || 'unknown';
 }
 
-function buildTextMessage({name, email, message}: z.infer<typeof contactSchema>) {
+function buildTextMessage({ name, email, message }: z.infer<typeof contactSchema>) {
   return [`Name: ${name}`, `Email: ${email}`, '', 'Message:', message].join('\n');
 }
 
-function buildHtmlMessage({name, email, message}: z.infer<typeof contactSchema>) {
+function buildHtmlMessage({ name, email, message }: z.infer<typeof contactSchema>) {
   return `
     <div style="font-family:Arial,sans-serif;line-height:1.6;color:#111827">
       <h2>New portfolio contact message</h2>

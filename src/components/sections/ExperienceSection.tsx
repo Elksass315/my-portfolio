@@ -1,11 +1,11 @@
 'use client';
 
-import {motion} from 'framer-motion';
-import {useTranslations} from 'next-intl';
+import { motion } from 'framer-motion';
+import { useTranslations } from 'next-intl';
 
-import {Badge} from '@/components/ui/Badge';
-import {SectionHeading} from '@/components/ui/SectionHeading';
-import {experience} from '@/lib/constants/profile';
+import { Badge } from '@/components/ui/Badge';
+import { SectionHeading } from '@/components/ui/SectionHeading';
+import { experience } from '@/lib/constants/profile';
 
 export default function ExperienceSection() {
   const t = useTranslations('experience');
@@ -21,10 +21,10 @@ export default function ExperienceSection() {
               <motion.article
                 key={entry.key}
                 className="relative rounded-[8px] border border-[var(--border)] bg-[var(--bg-secondary)] p-6"
-                initial={{opacity: 0, x: -28}}
-                whileInView={{opacity: 1, x: 0}}
-                viewport={{once: true, amount: 0.35}}
-                transition={{duration: 0.45, delay: index * 0.08}}
+                initial={{ opacity: 0, x: -28 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, amount: 0.35 }}
+                transition={{ duration: 0.45, delay: index * 0.08 }}
               >
                 <span
                   className="absolute top-7 h-3 w-3 rounded-full border-2 border-[var(--bg-primary)] bg-[var(--accent)] shadow-[0_0_18px_var(--accent-glow)] ltr:-left-[2.15rem] rtl:-right-[2.15rem]"

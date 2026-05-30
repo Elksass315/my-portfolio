@@ -1,14 +1,14 @@
-import {hasLocale, NextIntlClientProvider} from 'next-intl';
-import {getTranslations, setRequestLocale} from 'next-intl/server';
-import {Inter, JetBrains_Mono} from 'next/font/google';
-import {notFound} from 'next/navigation';
-import type {Metadata} from 'next';
-import type {ReactNode} from 'react';
+import { hasLocale, NextIntlClientProvider } from 'next-intl';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { Inter, JetBrains_Mono } from 'next/font/google';
+import { notFound } from 'next/navigation';
+import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
 
-import {Footer} from '@/components/layout/Footer';
-import {Navbar} from '@/components/layout/Navbar';
-import {AppProviders} from '@/components/providers/AppProviders';
-import {routing} from '@/i18n/routing';
+import { Footer } from '@/components/layout/Footer';
+import { Navbar } from '@/components/layout/Navbar';
+import { AppProviders } from '@/components/providers/AppProviders';
+import { routing } from '@/i18n/routing';
 import '@/styles/globals.css';
 
 const inter = Inter({
@@ -23,16 +23,18 @@ const jetbrains = JetBrains_Mono({
   display: 'swap'
 });
 
-type LocaleParams = Promise<{locale: string}>;
+type LocaleParams = Promise<{ locale: string }>;
 
 export function generateStaticParams() {
-  return routing.locales.map((locale) => ({locale}));
+  return routing.locales.map((locale) => ({ locale }));
 }
 
-export async function generateMetadata({params}: {params: LocaleParams}): Promise<Metadata> {
-  const {locale: requestedLocale} = await params;
-  const locale = hasLocale(routing.locales, requestedLocale) ? requestedLocale : routing.defaultLocale;
-  const t = await getTranslations({locale, namespace: 'metadata'});
+export async function generateMetadata({ params }: { params: LocaleParams }): Promise<Metadata> {
+  const { locale: requestedLocale } = await params;
+  const locale = hasLocale(routing.locales, requestedLocale)
+    ? requestedLocale
+    : routing.defaultLocale;
+  const t = await getTranslations({ locale, namespace: 'metadata' });
 
   return {
     metadataBase: new URL(process.env.SITE_URL || 'https://omar-elksass.dev'),
@@ -75,7 +77,7 @@ export default async function LocaleLayout({
   children: ReactNode;
   params: LocaleParams;
 }) {
-  const {locale} = await params;
+  const { locale } = await params;
 
   if (!hasLocale(routing.locales, locale)) {
     notFound();

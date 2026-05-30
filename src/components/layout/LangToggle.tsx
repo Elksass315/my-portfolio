@@ -1,11 +1,11 @@
 'use client';
 
-import {useLocale, useTranslations} from 'next-intl';
-import {useTransition} from 'react';
+import { useLocale, useTranslations } from 'next-intl';
+import { useTransition } from 'react';
 
-import {usePathname, useRouter} from '@/i18n/navigation';
-import type {Locale} from '@/i18n/routing';
-import {cn} from '@/lib/utils';
+import { usePathname, useRouter } from '@/i18n/navigation';
+import type { Locale } from '@/i18n/routing';
+import { cn } from '@/lib/utils';
 
 export function LangToggle() {
   const t = useTranslations('language');
@@ -16,7 +16,7 @@ export function LangToggle() {
 
   function switchLocale(nextLocale: Locale) {
     startTransition(() => {
-      router.replace(pathname, {locale: nextLocale});
+      router.replace(pathname, { locale: nextLocale });
     });
   }
 

@@ -1,0 +1,13 @@
+.git
+.github
+.husky
+.next
+coverage
+Dockerfile
+compose.yml
+node_modules
+npm-debug.log*
+README.md
+.env
+.env.*
+!.env.example

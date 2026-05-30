@@ -1,15 +1,15 @@
 'use client';
 
-import {Moon, Sun} from 'lucide-react';
-import {useTheme} from 'next-themes';
-import {useEffect, useState} from 'react';
-import {useTranslations} from 'next-intl';
+import { Moon, Sun } from 'lucide-react';
+import { useTheme } from 'next-themes';
+import { useEffect, useState } from 'react';
+import { useTranslations } from 'next-intl';
 
-import {Button} from '@/components/ui/Button';
+import { Button } from '@/components/ui/Button';
 
 export function ThemeToggle() {
   const t = useTranslations('theme');
-  const {resolvedTheme, setTheme} = useTheme();
+  const { resolvedTheme, setTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {

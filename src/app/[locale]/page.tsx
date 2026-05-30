@@ -1,10 +1,10 @@
 import dynamic from 'next/dynamic';
-import {hasLocale} from 'next-intl';
-import {notFound} from 'next/navigation';
+import { hasLocale } from 'next-intl';
+import { notFound } from 'next/navigation';
 
 import HeroSection from '@/components/sections/HeroSection';
-import {routing} from '@/i18n/routing';
-import {setRequestLocale} from 'next-intl/server';
+import { routing } from '@/i18n/routing';
+import { setRequestLocale } from 'next-intl/server';
 
 const AboutSection = dynamic(() => import('@/components/sections/AboutSection'), {
   loading: () => <SectionFallback />
@@ -28,10 +28,10 @@ const ContactSection = dynamic(() => import('@/components/sections/ContactSectio
   loading: () => <SectionFallback />
 });
 
-type PageParams = Promise<{locale: string}>;
+type PageParams = Promise<{ locale: string }>;
 
 export function generateStaticParams() {
-  return routing.locales.map((locale) => ({locale}));
+  return routing.locales.map((locale) => ({ locale }));
 }
 
 function SectionFallback() {
@@ -48,8 +48,8 @@ function SectionFallback() {
   );
 }
 
-export default async function HomePage({params}: {params: PageParams}) {
-  const {locale} = await params;
+export default async function HomePage({ params }: { params: PageParams }) {
+  const { locale } = await params;
 
   if (!hasLocale(routing.locales, locale)) {
     notFound();

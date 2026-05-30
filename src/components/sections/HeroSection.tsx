@@ -1,16 +1,16 @@
 'use client';
 
-import {motion} from 'framer-motion';
-import {ArrowDown, Download} from 'lucide-react';
-import {useTranslations} from 'next-intl';
-import {useEffect, useMemo, useState} from 'react';
+import { motion } from 'framer-motion';
+import { ArrowDown, Download } from 'lucide-react';
+import { useTranslations } from 'next-intl';
+import { useEffect, useMemo, useState } from 'react';
 
-import {ButtonLink} from '@/components/ui/Button';
-import {heroBadges, profileLinks, typewriterKeys} from '@/lib/constants/profile';
-import {cn} from '@/lib/utils';
+import { ButtonLink } from '@/components/ui/Button';
+import { heroBadges, profileLinks, typewriterKeys } from '@/lib/constants/profile';
+import { cn } from '@/lib/utils';
 
 const container = {
-  hidden: {opacity: 0},
+  hidden: { opacity: 0 },
   visible: {
     opacity: 1,
     transition: {
@@ -20,8 +20,8 @@ const container = {
 };
 
 const item = {
-  hidden: {opacity: 0, y: 18},
-  visible: {opacity: 1, y: 0, transition: {duration: 0.45}}
+  hidden: { opacity: 0, y: 18 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.45 } }
 };
 
 function Typewriter() {
@@ -112,7 +112,10 @@ export default function HeroSection() {
           initial="hidden"
           animate="visible"
         >
-          <motion.p className="mb-4 font-mono text-sm uppercase text-[var(--text-muted)]" variants={item}>
+          <motion.p
+            className="mb-4 font-mono text-sm uppercase text-[var(--text-muted)]"
+            variants={item}
+          >
             {t('eyebrow')}
           </motion.p>
           <motion.h1
@@ -124,10 +127,16 @@ export default function HeroSection() {
           <motion.div className="mb-6" variants={item}>
             <Typewriter />
           </motion.div>
-          <motion.p className="mx-auto mb-8 max-w-2xl text-lg text-[var(--text-muted)] md:text-xl" variants={item}>
+          <motion.p
+            className="mx-auto mb-8 max-w-2xl text-lg text-[var(--text-muted)] md:text-xl"
+            variants={item}
+          >
             {t('summary')}
           </motion.p>
-          <motion.div className="flex flex-col items-center justify-center gap-3 sm:flex-row" variants={item}>
+          <motion.div
+            className="flex flex-col items-center justify-center gap-3 sm:flex-row"
+            variants={item}
+          >
             <ButtonLink href="#projects">
               {t('viewWork')}
               <ArrowDown size={16} aria-hidden />

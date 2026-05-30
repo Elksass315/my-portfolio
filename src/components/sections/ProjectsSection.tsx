@@ -1,12 +1,12 @@
 'use client';
 
-import {motion} from 'framer-motion';
-import {useTranslations} from 'next-intl';
+import { motion } from 'framer-motion';
+import { useTranslations } from 'next-intl';
 
-import {Badge} from '@/components/ui/Badge';
-import {Card} from '@/components/ui/Card';
-import {SectionHeading} from '@/components/ui/SectionHeading';
-import {projects} from '@/lib/constants/profile';
+import { Badge } from '@/components/ui/Badge';
+import { Card } from '@/components/ui/Card';
+import { SectionHeading } from '@/components/ui/SectionHeading';
+import { projects } from '@/lib/constants/profile';
 
 export default function ProjectsSection() {
   const t = useTranslations('projects');
@@ -19,11 +19,11 @@ export default function ProjectsSection() {
           {projects.map((project, index) => (
             <motion.div
               key={project.key}
-              whileHover={{y: -4}}
-              initial={{opacity: 0, y: 24}}
-              whileInView={{opacity: 1, y: 0}}
-              viewport={{once: true, amount: 0.3}}
-              transition={{duration: 0.42, delay: index * 0.08}}
+              whileHover={{ y: -4 }}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.42, delay: index * 0.08 }}
             >
               <Card className="group h-full overflow-hidden hover:shadow-[0_0_0_1px_var(--border),0_4px_24px_var(--accent-glow)]">
                 <div className={`h-1.5 bg-gradient-to-r ${project.tone}`} />

@@ -1,4 +1,4 @@
-import type {LucideIcon} from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 import {
   Boxes,
   BrainCircuit,
@@ -20,11 +20,11 @@ export const locales = ['en', 'ar'] as const;
 export type Locale = (typeof locales)[number];
 
 export const navItems = [
-  {id: 'about', labelKey: 'about'},
-  {id: 'skills', labelKey: 'skills'},
-  {id: 'experience', labelKey: 'experience'},
-  {id: 'projects', labelKey: 'projects'},
-  {id: 'contact', labelKey: 'contact'}
+  { id: 'about', labelKey: 'about' },
+  { id: 'skills', labelKey: 'skills' },
+  { id: 'experience', labelKey: 'experience' },
+  { id: 'projects', labelKey: 'projects' },
+  { id: 'contact', labelKey: 'contact' }
 ] as const;
 
 export const heroBadges = ['NestJS', 'TypeScript', 'PostgreSQL', 'Docker', 'Redis', 'AWS'];
@@ -42,15 +42,15 @@ export const profileLinks = {
 } as const;
 
 export const aboutFacts = [
-  {key: 'location', icon: MapPin},
-  {key: 'education', icon: BrainCircuit}
+  { key: 'location', icon: MapPin },
+  { key: 'education', icon: BrainCircuit }
 ] as const;
 
 export const stats = [
-  {key: 'users', value: 40000, suffix: '+', labelKey: 'activeUsers'},
-  {key: 'modules', value: 10, suffix: '+', labelKey: 'erpModules'},
-  {key: 'speedup', value: 30, suffix: '%', labelKey: 'apiSpeedup'},
-  {key: 'years', value: 2, suffix: '+', labelKey: 'yearsExp'}
+  { key: 'users', value: 40000, suffix: '+', labelKey: 'activeUsers' },
+  { key: 'modules', value: 10, suffix: '+', labelKey: 'erpModules' },
+  { key: 'speedup', value: 30, suffix: '%', labelKey: 'apiSpeedup' },
+  { key: 'years', value: 2, suffix: '+', labelKey: 'yearsExp' }
 ] as const;
 
 type SkillCategory = {
@@ -222,15 +222,20 @@ export const projects = [
 ] as const;
 
 export const contactCards = [
-  {key: 'email', icon: Mail, value: profileLinks.email, href: `mailto:${profileLinks.email}`},
-  {key: 'phone', icon: Phone, value: profileLinks.phone, href: `tel:+201033069068`},
-  {key: 'linkedin', icon: BriefcaseBusiness, value: profileLinks.linkedinLabel, href: profileLinks.linkedin},
-  {key: 'github', icon: Code2, value: profileLinks.githubLabel, href: profileLinks.github}
+  { key: 'email', icon: Mail, value: profileLinks.email, href: `mailto:${profileLinks.email}` },
+  { key: 'phone', icon: Phone, value: profileLinks.phone, href: `tel:+201033069068` },
+  {
+    key: 'linkedin',
+    icon: BriefcaseBusiness,
+    value: profileLinks.linkedinLabel,
+    href: profileLinks.linkedin
+  },
+  { key: 'github', icon: Code2, value: profileLinks.githubLabel, href: profileLinks.github }
 ] as const;
 
 export const socialLinks = [
-  {key: 'github', icon: Code2, href: profileLinks.github},
-  {key: 'linkedin', icon: BriefcaseBusiness, href: profileLinks.linkedin}
+  { key: 'github', icon: Code2, href: profileLinks.github },
+  { key: 'linkedin', icon: BriefcaseBusiness, href: profileLinks.linkedin }
 ] as const;
 
 export const sectionIcons = {

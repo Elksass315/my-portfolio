@@ -1,12 +1,12 @@
 'use client';
 
-import {motion} from 'framer-motion';
-import {useTranslations} from 'next-intl';
+import { motion } from 'framer-motion';
+import { useTranslations } from 'next-intl';
 
-import {Badge} from '@/components/ui/Badge';
-import {Card} from '@/components/ui/Card';
-import {SectionHeading} from '@/components/ui/SectionHeading';
-import {skillCategories} from '@/lib/constants/profile';
+import { Badge } from '@/components/ui/Badge';
+import { Card } from '@/components/ui/Card';
+import { SectionHeading } from '@/components/ui/SectionHeading';
+import { skillCategories } from '@/lib/constants/profile';
 
 export default function SkillsSection() {
   const t = useTranslations('skills');
@@ -16,13 +16,13 @@ export default function SkillsSection() {
       <div className="mx-auto max-w-6xl">
         <SectionHeading>{t('title')}</SectionHeading>
         <div className="grid gap-5 lg:grid-cols-2">
-          {skillCategories.map(({key, icon: Icon, skills}, index) => (
+          {skillCategories.map(({ key, icon: Icon, skills }, index) => (
             <motion.div
               key={key}
-              initial={{opacity: 0, y: 28}}
-              whileInView={{opacity: 1, y: 0}}
-              viewport={{once: true, amount: 0.25}}
-              transition={{duration: 0.45, delay: index * 0.06}}
+              initial={{ opacity: 0, y: 28 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.25 }}
+              transition={{ duration: 0.45, delay: index * 0.06 }}
             >
               <Card className="h-full p-6 hover:-translate-y-1 hover:shadow-[0_0_0_1px_var(--border),0_4px_24px_var(--accent-glow)]">
                 <div className="mb-5 flex items-center gap-3">

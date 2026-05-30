@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 @theme inline {
   --font-sans: var(--font-inter);
@@ -18,7 +18,7 @@
   --terminal-green: #4ade80;
 }
 
-[data-theme="light"] {
+[data-theme='light'] {
   color-scheme: light;
   --bg-primary: #f8f9ff;
   --bg-secondary: #ffffff;
@@ -31,7 +31,7 @@
   --terminal-green: #16a34a;
 }
 
-[data-theme="dark"] {
+[data-theme='dark'] {
   color-scheme: dark;
 }
 
@@ -66,7 +66,11 @@ textarea {
 .tech-grid {
   background-image:
     radial-gradient(circle at 50% 35%, var(--accent-glow), transparent 34rem),
-    radial-gradient(circle, color-mix(in srgb, var(--accent) 26%, transparent) 1px, transparent 1px),
+    radial-gradient(
+      circle,
+      color-mix(in srgb, var(--accent) 26%, transparent) 1px,
+      transparent 1px
+    ),
     linear-gradient(color-mix(in srgb, var(--border) 54%, transparent) 1px, transparent 1px),
     linear-gradient(90deg, color-mix(in srgb, var(--border) 54%, transparent) 1px, transparent 1px);
   background-position:
@@ -82,7 +86,9 @@ textarea {
 }
 
 .card-glow {
-  box-shadow: 0 0 0 1px var(--border), 0 4px 24px var(--accent-glow);
+  box-shadow:
+    0 0 0 1px var(--border),
+    0 4px 24px var(--accent-glow);
 }
 
 .cursor-blink {
@@ -104,11 +110,11 @@ textarea {
   background: linear-gradient(180deg, transparent, var(--accent), transparent);
 }
 
-[dir="ltr"] .timeline-line {
+[dir='ltr'] .timeline-line {
   left: 0.35rem;
 }
 
-[dir="rtl"] .timeline-line {
+[dir='rtl'] .timeline-line {
   right: 0.35rem;
 }
 

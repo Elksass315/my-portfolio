@@ -1,9 +1,9 @@
 'use client';
 
-import {motion} from 'framer-motion';
+import { motion } from 'framer-motion';
 import Image from 'next/image';
-import {useTranslations} from 'next-intl';
-import {GitHubCalendar} from 'react-github-calendar';
+import { useTranslations } from 'next-intl';
+import { GitHubCalendar } from 'react-github-calendar';
 
 const githubUrl = 'https://github.com/Elksass315';
 
@@ -53,10 +53,10 @@ export default function GitHubStatsSection() {
       <div className="mx-auto max-w-6xl">
         <motion.h2
           className="mb-10 text-center text-3xl font-bold text-[var(--text-primary)] md:text-4xl"
-          initial={{opacity: 0, y: 18}}
-          whileInView={{opacity: 1, y: 0}}
-          viewport={{once: true, amount: 0.5}}
-          transition={{duration: 0.45}}
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.5 }}
+          transition={{ duration: 0.45 }}
         >
           {t('title')}
         </motion.h2>
@@ -64,14 +64,16 @@ export default function GitHubStatsSection() {
         <div className="grid gap-5">
           <motion.div
             className="overflow-hidden rounded-[8px] border border-[var(--border)] bg-[#0d1117] p-5 shadow-[0_0_24px_rgba(127,63,191,0.12)]"
-            initial={{opacity: 0, y: 24}}
-            whileInView={{opacity: 1, y: 0}}
-            viewport={{once: true, amount: 0.25}}
-            transition={{duration: 0.45}}
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.25 }}
+            transition={{ duration: 0.45 }}
           >
             <div className="mb-5 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
               <div>
-                <h3 className="text-xl font-semibold text-[var(--text-primary)]">{t('liveTitle')}</h3>
+                <h3 className="text-xl font-semibold text-[var(--text-primary)]">
+                  {t('liveTitle')}
+                </h3>
                 <p className="mt-1 text-sm text-[var(--text-muted)]">{t('liveDescription')}</p>
               </div>
               <a
@@ -115,10 +117,10 @@ export default function GitHubStatsSection() {
               target="_blank"
               rel="noreferrer"
               className={`block overflow-hidden rounded-[8px] border border-[var(--border)] bg-[#0d1117] transition hover:-translate-y-1 hover:border-[var(--accent)] hover:shadow-[0_0_24px_var(--accent-glow)] ${card.className}`}
-              initial={{opacity: 0, y: 24}}
-              whileInView={{opacity: 1, y: 0}}
-              viewport={{once: true, amount: 0.25}}
-              transition={{duration: 0.45, delay: index * 0.08}}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.25 }}
+              transition={{ duration: 0.45, delay: index * 0.08 }}
             >
               <Image
                 src={card.src}
@@ -139,10 +141,10 @@ export default function GitHubStatsSection() {
                 target="_blank"
                 rel="noreferrer"
                 className={`block overflow-hidden rounded-[8px] border border-[var(--border)] bg-[#0d1117] transition hover:-translate-y-1 hover:border-[var(--accent)] hover:shadow-[0_0_24px_var(--accent-glow)] ${card.className}`}
-                initial={{opacity: 0, y: 24}}
-                whileInView={{opacity: 1, y: 0}}
-                viewport={{once: true, amount: 0.2}}
-                transition={{duration: 0.45, delay: index * 0.08}}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.45, delay: index * 0.08 }}
               >
                 <Image
                   src={card.src}

@@ -1,8 +1,8 @@
 'use client';
 
-import {useTranslations} from 'next-intl';
+import { useTranslations } from 'next-intl';
 
-import {socialLinks} from '@/lib/constants/profile';
+import { socialLinks } from '@/lib/constants/profile';
 
 export function Footer() {
   const t = useTranslations('common');
@@ -13,7 +13,7 @@ export function Footer() {
         <p>{t('copyright')}</p>
         <p className="md:text-center">{t('builtWith')}</p>
         <div className="flex gap-3 md:justify-end">
-          {socialLinks.map(({key, icon: Icon, href}) => (
+          {socialLinks.map(({ key, icon: Icon, href }) => (
             <a
               key={key}
               href={href}

@@ -10,23 +10,27 @@ type Bucket = {
 
 const buckets = new Map<string, Bucket>();
 
-export function rateLimit(key: string, {limit, windowMs}: RateLimitOptions) {
+export function rateLimit(key: string, { limit, windowMs }: RateLimitOptions) {
   const now = Date.now();
   const existing = buckets.get(key);
 
   if (!existing || existing.resetAt <= now) {
     const resetAt = now + windowMs;
-    buckets.set(key, {count: 1, resetAt});
+    buckets.set(key, { count: 1, resetAt });
     cleanupBuckets(now);
-    return {allowed: true, remaining: Math.max(limit - 1, 0), resetAt};
+    return { allowed: true, remaining: Math.max(limit - 1, 0), resetAt };
   }
 
   if (existing.count >= limit) {
-    return {allowed: false, remaining: 0, resetAt: existing.resetAt};
+    return { allowed: false, remaining: 0, resetAt: existing.resetAt };
   }
 
   existing.count += 1;
-  return {allowed: true, remaining: Math.max(limit - existing.count, 0), resetAt: existing.resetAt};
+  return {
+    allowed: true,
+    remaining: Math.max(limit - existing.count, 0),
+    resetAt: existing.resetAt
+  };
 }
 
 function cleanupBuckets(now: number) {

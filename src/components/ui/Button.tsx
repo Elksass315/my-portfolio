@@ -1,6 +1,6 @@
-import type {AnchorHTMLAttributes, ButtonHTMLAttributes, ReactNode} from 'react';
+import type { AnchorHTMLAttributes, ButtonHTMLAttributes, ReactNode } from 'react';
 
-import {cn} from '@/lib/utils';
+import { cn } from '@/lib/utils';
 
 type Variant = 'primary' | 'outline' | 'ghost';
 
@@ -22,7 +22,7 @@ type ButtonBaseProps = {
 type ButtonProps = ButtonBaseProps & ButtonHTMLAttributes<HTMLButtonElement>;
 type ButtonLinkProps = ButtonBaseProps & AnchorHTMLAttributes<HTMLAnchorElement>;
 
-export function Button({children, className, variant = 'primary', ...props}: ButtonProps) {
+export function Button({ children, className, variant = 'primary', ...props }: ButtonProps) {
   return (
     <button
       className={cn(
@@ -37,7 +37,12 @@ export function Button({children, className, variant = 'primary', ...props}: But
   );
 }
 
-export function ButtonLink({children, className, variant = 'primary', ...props}: ButtonLinkProps) {
+export function ButtonLink({
+  children,
+  className,
+  variant = 'primary',
+  ...props
+}: ButtonLinkProps) {
   return (
     <a
       className={cn(
