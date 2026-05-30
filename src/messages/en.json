@@ -1,0 +1,182 @@
+{
+  "metadata": {
+    "title": "Omar Elksass | Backend Engineer",
+    "description": "Mid-Level Backend Engineer specializing in NestJS, TypeScript, PostgreSQL, and scalable microservices.",
+    "ogAlt": "Abstract distributed systems architecture visual for Omar Elksass portfolio"
+  },
+  "common": {
+    "name": "Omar Elksass",
+    "logo": "Omar.dev",
+    "builtWith": "Built with Next.js & TypeScript",
+    "copyright": "© 2025 Omar Elksass",
+    "external": "Open external profile"
+  },
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "projects": "Projects",
+    "contact": "Contact",
+    "menu": "Open navigation menu",
+    "close": "Close navigation menu"
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "light": "Light mode",
+    "dark": "Dark mode"
+  },
+  "language": {
+    "label": "Switch language",
+    "english": "EN",
+    "arabic": "AR"
+  },
+  "hero": {
+    "eyebrow": "Hello, I'm",
+    "roles": {
+      "backend": "Backend Engineer",
+      "nestjs": "NestJS Architect",
+      "microservices": "Microservices Builder",
+      "performance": "API Performance Optimizer"
+    },
+    "summary": "Building distributed systems that scale — from ERP platforms to 40,000+ user real-time apps.",
+    "viewWork": "View My Work",
+    "downloadCv": "Download CV",
+    "scrollHint": "Scroll to projects"
+  },
+  "about": {
+    "title": "About me",
+    "body": "I'm a backend engineer who enjoys turning ideas into reliable, maintainable software. I focus on building scalable APIs, clean backend architecture, real-time systems, and database-driven products using NestJS, TypeScript, PostgreSQL, Redis, Docker, and AWS. I like working on products that solve real problems, learning from every project, and sharing what I learn with other developers.",
+    "highlights": {
+      "programming": "Enjoy to do programming and sharing knowledge",
+      "writing": "Love to writing code and learning new features",
+      "improving": "Try to improve myself by solving problems on LeetCode, reading books, and more 💪",
+      "backend": "Back-End developing using Node.js"
+    },
+    "facts": {
+      "location": "Egypt (Kafr El Sheikh)",
+      "education": "B.Sc. Artificial Intelligence — GPA 3.69 / Distinction"
+    },
+    "visualAlt": "Illustration of a developer working on a laptop",
+    "stats": {
+      "activeUsers": "Active Users",
+      "erpModules": "ERP Modules",
+      "apiSpeedup": "API Speedup",
+      "yearsExp": "Years Exp."
+    }
+  },
+  "skills": {
+    "title": "Technical Arsenal",
+    "categories": {
+      "backend": "Core Backend",
+      "databases": "Databases & Storage",
+      "architecture": "Architecture",
+      "realtime": "Real-Time & Queues",
+      "devops": "DevOps & Cloud",
+      "integrations": "Integrations",
+      "quality": "Testing & Quality"
+    }
+  },
+  "tools": {
+    "title": "Languages & Tools:",
+    "openTool": "Open {name} website"
+  },
+  "experience": {
+    "title": "Experience",
+    "items": {
+      "somion": {
+        "company": "somion.org",
+        "role": "Backend Engineer",
+        "date": "Dec 2025 – Present",
+        "description": "Sole backend architect of a 10-module distributed ERP system built with NestJS microservices and EDA. Modules: HR, Accounting, CRM, Sales, Task Manager, Real-Time Chat, Drive, Mail, Teams, Auth."
+      },
+      "estqrar": {
+        "company": "Estqrar",
+        "role": "Backend Developer (Part-Time)",
+        "date": "Mar 2025 – Dec 2025",
+        "description": "Built real-time chat with Socket.IO and integrated Stripe, Neoleap, and Paylink payments. Platform serves 40,000+ active users. Migrated codebase from Express.js to NestJS."
+      },
+      "aiot": {
+        "company": "AIOT Group",
+        "role": "Backend Developer",
+        "date": "Oct 2024 – Dec 2025",
+        "description": "Multi-product backend engineering across REST and WebSocket APIs, TypeORM and Prisma, Docker and Nginx deployment on AWS EC2, Redis caching, BullMQ queues, and team code reviews."
+      },
+      "travel": {
+        "company": "Travel Sync",
+        "role": "Backend Developer",
+        "date": "Aug 2024 – Mar 2025",
+        "description": "Built travel booking APIs with third-party integrations. Achieved 30% API response time improvement through query optimization and indexing."
+      }
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "actions": {
+      "github": "GitHub",
+      "live": "Live"
+    },
+    "items": {
+      "somion": {
+        "name": "somion ERP Platform",
+        "description": "Full-scale 10-module distributed ERP built on microservices and EDA from the ground up as sole backend architect.",
+        "metric": "10 Modules · Solo Architect"
+      },
+      "estqrar": {
+        "name": "Estqrar App",
+        "description": "Multi-tenant real-time platform with Socket.IO chat and multi-gateway payment processing.",
+        "metric": "40,000+ Active Users"
+      },
+      "poultry": {
+        "name": "The Poultry Platform",
+        "description": "B2B marketplace with AI-powered disease detection and chatbot engine serving agriculture businesses.",
+        "metric": "10,000+ Users · AI Integration"
+      }
+    }
+  },
+  "githubStats": {
+    "title": "GitHub Activity",
+    "liveTitle": "Live Contributions",
+    "liveDescription": "Latest public GitHub contribution activity from Elksass315.",
+    "viewProfile": "View GitHub profile",
+    "totalCount": "{{count}} contributions in the last year",
+    "less": "Less",
+    "more": "More",
+    "alt": {
+      "streak": "Elksass315's GitHub streak",
+      "contribution": "Elksass315's GitHub contribution summary",
+      "stats": "Elksass315's GitHub stats",
+      "languages": "Elksass315's top languages",
+      "activity": "Elksass315's GitHub activity graph"
+    }
+  },
+  "contact": {
+    "title": "Let's Build Something",
+    "subtitle": "Open to backend engineering roles, freelance projects, or just a good architecture conversation.",
+    "findMe": {
+      "title": "Find me at:",
+      "loveConnecting": "I love connecting with different people",
+      "middle": "so if you want to say",
+      "happyMeet": "hi, I'll be happy to meet you more!"
+    },
+    "cards": {
+      "email": "Email",
+      "phone": "Phone",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    },
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Send Message",
+      "sending": "Sending",
+      "successTitle": "Message sent successfully",
+      "success": "Thanks for reaching out. Your message landed safely, and I'll get back to you soon.",
+      "error": "Something went wrong while sending your message. Please try again in a moment.",
+      "rateLimited": "Too many messages were sent from this connection. Please wait a few minutes and try again.",
+      "nameRequired": "Name must be at least 2 characters.",
+      "emailInvalid": "Enter a valid email address.",
+      "messageRequired": "Message must be at least 10 characters."
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "metadata": {
+    "title": "عمر القصاص | Backend Engineer",
+    "description": "مهندس Backend متوسط الخبرة متخصص في NestJS و TypeScript و PostgreSQL وبناء Microservices قابلة للتوسع.",
+    "ogAlt": "تصور معماري مجرد للأنظمة الموزعة في موقع عمر القصاص"
+  },
+  "common": {
+    "name": "Omar Elksass",
+    "logo": "Omar.dev",
+    "builtWith": "تم البناء باستخدام Next.js و TypeScript",
+    "copyright": "© 2025 Omar Elksass",
+    "external": "فتح الملف الشخصي"
+  },
+  "nav": {
+    "about": "نبذة",
+    "skills": "المهارات",
+    "experience": "الخبرة",
+    "projects": "المشاريع",
+    "contact": "التواصل",
+    "menu": "فتح قائمة التنقل",
+    "close": "إغلاق قائمة التنقل"
+  },
+  "theme": {
+    "toggle": "تبديل المظهر",
+    "light": "الوضع الفاتح",
+    "dark": "الوضع الداكن"
+  },
+  "language": {
+    "label": "تغيير اللغة",
+    "english": "EN",
+    "arabic": "AR"
+  },
+  "hero": {
+    "eyebrow": "مرحباً، أنا",
+    "roles": {
+      "backend": "Backend Engineer",
+      "nestjs": "NestJS Architect",
+      "microservices": "Microservices Builder",
+      "performance": "API Performance Optimizer"
+    },
+    "summary": "أبني أنظمة موزعة قابلة للتوسع — من منصات ERP إلى تطبيقات لحظية تخدم أكثر من 40,000 مستخدم.",
+    "viewWork": "استعرض أعمالي",
+    "downloadCv": "تحميل السيرة الذاتية",
+    "scrollHint": "الانتقال إلى المشاريع"
+  },
+  "about": {
+    "title": "نبذة عني",
+    "body": "أنا مهندس Backend أستمتع بتحويل الأفكار إلى برمجيات موثوقة وسهلة الصيانة. أركز على بناء APIs قابلة للتوسع، ومعمارية Backend نظيفة، وأنظمة لحظية، ومنتجات تعتمد على قواعد البيانات باستخدام NestJS و TypeScript و PostgreSQL و Redis و Docker و AWS. أحب العمل على منتجات تحل مشاكل حقيقية، والتعلم من كل مشروع، ومشاركة ما أتعلمه مع المطورين.",
+    "highlights": {
+      "programming": "أستمتع بالبرمجة ومشاركة المعرفة",
+      "writing": "أحب كتابة الكود وتعلم ميزات جديدة",
+      "improving": "أحاول تطوير نفسي بحل مسائل على LeetCode وقراءة الكتب والمزيد 💪",
+      "backend": "تطوير Back-End باستخدام Node.js"
+    },
+    "facts": {
+      "location": "مصر (كفر الشيخ)",
+      "education": "بكالوريوس الذكاء الاصطناعي — GPA 3.69 / Distinction"
+    },
+    "visualAlt": "رسم توضيحي لمطور يعمل على حاسوب محمول",
+    "stats": {
+      "activeUsers": "مستخدم نشط",
+      "erpModules": "وحدات ERP",
+      "apiSpeedup": "تحسين سرعة API",
+      "yearsExp": "سنوات خبرة"
+    }
+  },
+  "skills": {
+    "title": "الترسانة التقنية",
+    "categories": {
+      "backend": "Core Backend",
+      "databases": "Databases & Storage",
+      "architecture": "Architecture",
+      "realtime": "Real-Time & Queues",
+      "devops": "DevOps & Cloud",
+      "integrations": "Integrations",
+      "quality": "Testing & Quality"
+    }
+  },
+  "tools": {
+    "title": "Languages & Tools:",
+    "openTool": "فتح موقع {name}"
+  },
+  "experience": {
+    "title": "الخبرة",
+    "items": {
+      "somion": {
+        "company": "somion.org",
+        "role": "Backend Engineer",
+        "date": "Dec 2025 – Present",
+        "description": "المهندس الوحيد لمنظومة ERP موزعة من 10 وحدات مبنية باستخدام NestJS Microservices و EDA. تشمل الوحدات: HR و Accounting و CRM و Sales و Task Manager و Real-Time Chat و Drive و Mail و Teams و Auth."
+      },
+      "estqrar": {
+        "company": "Estqrar",
+        "role": "Backend Developer (Part-Time)",
+        "date": "Mar 2025 – Dec 2025",
+        "description": "بنيت محادثات لحظية باستخدام Socket.IO ودمجت بوابات دفع Stripe و Neoleap و Paylink. تخدم المنصة أكثر من 40,000 مستخدم نشط، كما نقلت الكود من Express.js إلى NestJS."
+      },
+      "aiot": {
+        "company": "AIOT Group",
+        "role": "Backend Developer",
+        "date": "Oct 2024 – Dec 2025",
+        "description": "عملت على عدة منتجات Backend تشمل REST و WebSocket APIs، و TypeORM و Prisma، ونشر Docker و Nginx على AWS EC2، و Redis caching، و BullMQ queues، ومراجعات كود للفريق."
+      },
+      "travel": {
+        "company": "Travel Sync",
+        "role": "Backend Developer",
+        "date": "Aug 2024 – Mar 2025",
+        "description": "بنيت APIs لحجوزات السفر مع تكاملات خارجية، وحققت تحسيناً بنسبة 30% في زمن استجابة API عبر تحسين الاستعلامات والفهرسة."
+      }
+    }
+  },
+  "projects": {
+    "title": "المشاريع",
+    "actions": {
+      "github": "GitHub",
+      "live": "Live"
+    },
+    "items": {
+      "somion": {
+        "name": "somion ERP Platform",
+        "description": "منصة ERP موزعة من 10 وحدات مبنية على Microservices و EDA من الصفر بصفتي مهندس Backend الوحيد.",
+        "metric": "10 Modules · Solo Architect"
+      },
+      "estqrar": {
+        "name": "Estqrar App",
+        "description": "منصة Real-Time متعددة المستأجرين تضم محادثات Socket.IO ومعالجة مدفوعات عبر عدة بوابات.",
+        "metric": "40,000+ Active Users"
+      },
+      "poultry": {
+        "name": "The Poultry Platform",
+        "description": "سوق B2B يضم كشف أمراض مدعوم بالذكاء الاصطناعي ومحرك Chatbot لخدمة أعمال الزراعة.",
+        "metric": "10,000+ Users · AI Integration"
+      }
+    }
+  },
+  "githubStats": {
+    "title": "نشاط GitHub",
+    "liveTitle": "المساهمات المباشرة",
+    "liveDescription": "آخر نشاط مساهمات GitHub العام لحساب Elksass315.",
+    "viewProfile": "عرض حساب GitHub",
+    "totalCount": "{{count}} مساهمة في آخر سنة",
+    "less": "أقل",
+    "more": "أكثر",
+    "alt": {
+      "streak": "سلسلة مساهمات Elksass315 على GitHub",
+      "contribution": "ملخص مساهمات Elksass315 على GitHub",
+      "stats": "إحصائيات Elksass315 على GitHub",
+      "languages": "أكثر لغات Elksass315 استخداماً",
+      "activity": "رسم نشاط Elksass315 على GitHub"
+    }
+  },
+  "contact": {
+    "title": "لنبنِ شيئاً معاً",
+    "subtitle": "متاح لفرص Backend Engineering، ومشاريع Freelance، أو نقاش معماري مفيد.",
+    "findMe": {
+      "title": "Find me at:",
+      "loveConnecting": "أحب التواصل مع أشخاص مختلفين",
+      "middle": "لذلك إذا أردت أن تقول",
+      "happyMeet": "مرحباً، سأكون سعيداً بالتعرف عليك أكثر!"
+    },
+    "cards": {
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    },
+    "form": {
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "message": "الرسالة",
+      "submit": "إرسال الرسالة",
+      "sending": "جاري الإرسال",
+      "successTitle": "تم إرسال الرسالة بنجاح",
+      "success": "شكراً لتواصلك. وصلت رسالتك بنجاح، وسأرد عليك قريباً.",
+      "error": "حدث خطأ أثناء إرسال الرسالة. حاول مرة أخرى بعد قليل.",
+      "rateLimited": "تم إرسال عدد كبير من الرسائل من هذا الاتصال. انتظر بضع دقائق ثم حاول مرة أخرى.",
+      "nameRequired": "يجب ألا يقل الاسم عن حرفين.",
+      "emailInvalid": "أدخل بريداً إلكترونياً صحيحاً.",
+      "messageRequired": "يجب ألا تقل الرسالة عن 10 أحرف."
+    }
+  }
+}
