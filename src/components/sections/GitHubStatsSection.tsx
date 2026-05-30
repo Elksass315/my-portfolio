@@ -62,54 +62,6 @@ export default function GitHubStatsSection() {
         </motion.h2>
 
         <div className="grid gap-5">
-          <motion.div
-            className="overflow-hidden rounded-[8px] border border-[var(--border)] bg-[#0d1117] p-5 shadow-[0_0_24px_rgba(127,63,191,0.12)]"
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.25 }}
-            transition={{ duration: 0.45 }}
-          >
-            <div className="mb-5 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
-              <div>
-                <h3 className="text-xl font-semibold text-[var(--text-primary)]">
-                  {t('liveTitle')}
-                </h3>
-                <p className="mt-1 text-sm text-[var(--text-muted)]">{t('liveDescription')}</p>
-              </div>
-              <a
-                href={githubUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="w-fit text-sm font-medium text-[var(--accent)] transition hover:text-[var(--text-primary)]"
-              >
-                {t('viewProfile')}
-              </a>
-            </div>
-
-            <div className="overflow-x-auto pb-2">
-              <GitHubCalendar
-                username="Elksass315"
-                year="last"
-                colorScheme="dark"
-                blockSize={12}
-                blockMargin={4}
-                blockRadius={2}
-                fontSize={12}
-                showWeekdayLabels={['mon', 'wed', 'fri']}
-                theme={{
-                  dark: ['#161b22', '#0e4429', '#006d32', '#26a641', '#39d353']
-                }}
-                labels={{
-                  totalCount: t('totalCount'),
-                  legend: {
-                    less: t('less'),
-                    more: t('more')
-                  }
-                }}
-              />
-            </div>
-          </motion.div>
-
           {statsCards.slice(0, 2).map((card, index) => (
             <motion.a
               key={card.altKey}
@@ -157,6 +109,53 @@ export default function GitHubStatsSection() {
               </motion.a>
             ))}
           </div>
+          <motion.div
+            className="overflow-hidden rounded-[8px] border border-[var(--border)] bg-[#0d1117] p-5 shadow-[0_0_24px_rgba(127,63,191,0.12)]"
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.25 }}
+            transition={{ duration: 0.45 }}
+          >
+            <div className="mb-5 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <h3 className="text-xl font-semibold text-[var(--text-primary)]">
+                  {t('liveTitle')}
+                </h3>
+                <p className="mt-1 text-sm text-[var(--text-muted)]">{t('liveDescription')}</p>
+              </div>
+              <a
+                href={githubUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="w-fit text-sm font-medium text-[var(--accent)] transition hover:text-[var(--text-primary)]"
+              >
+                {t('viewProfile')}
+              </a>
+            </div>
+
+            <div className="overflow-x-auto pb-2">
+              <GitHubCalendar
+                username="Elksass315"
+                year="last"
+                colorScheme="dark"
+                blockSize={12}
+                blockMargin={4}
+                blockRadius={2}
+                fontSize={12}
+                showWeekdayLabels={['mon', 'wed', 'fri']}
+                theme={{
+                  dark: ['#161b22', '#0e4429', '#006d32', '#26a641', '#39d353']
+                }}
+                labels={{
+                  totalCount: t.raw('totalCount') as string,
+                  legend: {
+                    less: t('less'),
+                    more: t('more')
+                  }
+                }}
+              />
+            </div>
+          </motion.div>
         </div>
       </div>
     </section>

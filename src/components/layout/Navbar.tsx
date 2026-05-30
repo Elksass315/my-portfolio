@@ -2,6 +2,7 @@
 
 import { AnimatePresence, motion, useScroll } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
+import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { useEffect, useState } from 'react';
 
@@ -72,9 +73,22 @@ export function Navbar() {
       transition={{ duration: 0.25 }}
     >
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <a href="#hero" className="font-mono text-sm font-semibold text-[var(--text-primary)]">
-          {tCommon('logo')}
-          <span className="cursor-blink text-[var(--accent)]">|</span>
+        <a
+          href="#hero"
+          className="flex items-center gap-2 font-mono text-sm font-semibold text-[var(--text-primary)]"
+        >
+          <Image
+            src="/logo.png"
+            alt={tCommon('name')}
+            width={32}
+            height={32}
+            className="h-8 w-8 rounded-[6px] border border-[var(--border)] object-cover"
+            priority
+          />
+          <span>
+            {tCommon('logo')}
+            <span className="cursor-blink text-[var(--accent)]">|</span>
+          </span>
         </a>
 
         <div className="hidden items-center gap-6 md:flex">{links}</div>

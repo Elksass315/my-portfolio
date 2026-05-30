@@ -40,6 +40,11 @@ export async function generateMetadata({ params }: { params: LocaleParams }): Pr
     metadataBase: new URL(process.env.SITE_URL || 'https://omar-elksass.dev'),
     title: t('title'),
     description: t('description'),
+    icons: {
+      icon: '/favicon.ico',
+      shortcut: '/favicon.ico',
+      apple: '/favicon.ico'
+    },
     alternates: {
       canonical: `/${locale}`,
       languages: {

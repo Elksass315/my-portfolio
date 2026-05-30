@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { ArrowDown, Download } from 'lucide-react';
+import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { useEffect, useMemo, useState } from 'react';
 
@@ -77,6 +78,18 @@ export default function HeroSection() {
       className="tech-grid relative flex min-h-[100svh] items-center overflow-hidden px-4 pt-16 sm:px-6 md:min-h-[clamp(620px,78svh,760px)] lg:px-8"
     >
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,transparent_0%,var(--bg-primary)_92%)]" />
+      <div className="pointer-events-none absolute inset-0 flex items-center justify-center overflow-hidden">
+        <Image
+          src="/logo.png"
+          alt=""
+          width={720}
+          height={720}
+          aria-hidden
+          priority
+          className="h-[min(84vw,680px)] w-[min(84vw,680px)] object-contain opacity-[0.09] mix-blend-screen drop-shadow-[0_0_70px_var(--accent-glow)] md:translate-y-4"
+        />
+      </div>
+      <div className="pointer-events-none absolute inset-x-0 top-20 mx-auto h-72 max-w-4xl bg-[radial-gradient(circle,color-mix(in_srgb,var(--accent)_18%,transparent),transparent_68%)] blur-2xl" />
 
       <div className="relative mx-auto flex w-full max-w-6xl justify-center py-16 text-center md:py-12">
         <div className="absolute end-4 top-12 hidden flex-col gap-3 lg:flex">
